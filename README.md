@@ -31,6 +31,7 @@ No modules.
 
 | Name | Type |
 | ---- | ---- |
+| [github_actions_runner_group.arc_code](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/actions_runner_group) | resource |
 | [github_actions_secret.secrets](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/actions_secret) | resource |
 | [github_branch_protection.protections](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/branch_protection) | resource |
 | [github_branch_protection.relaxed_protections](https://registry.terraform.io/providers/integrations/github/latest/docs/resources/branch_protection) | resource |
