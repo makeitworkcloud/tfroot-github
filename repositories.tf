@@ -98,7 +98,7 @@ locals {
       private                = false
       topics                 = ["app-of-apps", "argocd", "gitops", "k3s", "ksops", "kustomize", "sops"]
       protection_profile     = "strict"
-      required_status_checks = ["test"]
+      required_status_checks = ["test", "ci-logging / ci-logging"]
       dependabot_ecosystems  = ["github-actions"]
       allow_auto_merge       = true
     }
