@@ -107,9 +107,9 @@ locals {
       private                = false
       topics                 = ["github-actions", "github-workflows", "opentofu", "reusable-workflows", "shared-workflows"]
       protection_profile     = "strict"
-      required_status_checks = ["lint"]
+      required_status_checks = ["lint", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "terraform-libvirt-domain" = {
       archived               = false
