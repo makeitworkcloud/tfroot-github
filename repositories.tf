@@ -16,7 +16,7 @@ locals {
       archived               = false
       private                = true
       topics                 = ["agents", "documentation", "knowledge-base", "opencode"]
-      protection_profile     = "relaxed"
+      protection_profile     = "none"
       required_status_checks = []
       dependabot_ecosystems  = []
       allow_auto_merge       = false
@@ -53,7 +53,7 @@ locals {
       private                = false
       topics                 = ["cloudflare", "dns", "networking", "networkmanager", "python"]
       protection_profile     = "strict"
-      required_status_checks = ["lint-and-test (3.10)", "lint-and-test (3.11)", "lint-and-test (3.12)", "lint-and-test (3.13)", "type-check"]
+      required_status_checks = ["lint-and-test (3.10)", "lint-and-test (3.11)", "lint-and-test (3.12)", "lint-and-test (3.13)", "type-check", "package", "changelog"]
       dependabot_ecosystems  = ["github-actions", "pip"]
       allow_auto_merge       = false
     }
@@ -152,7 +152,7 @@ locals {
       private                = false
       topics                 = ["github-actions", "opentofu", "s3-backend", "sops", "tfstate", "terraform-provider-github"]
       protection_profile     = "strict"
-      required_status_checks = ["opentofu / test", "opentofu / plan"]
+      required_status_checks = ["opentofu / test", "opentofu / plan", "synthetic-tests"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
       allow_auto_merge       = false
     }
