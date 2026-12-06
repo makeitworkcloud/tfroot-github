@@ -166,7 +166,7 @@ locals {
       allow_auto_merge       = false
     }
     "tfroot-namecheap" = {
-      archived               = false
+      archived               = true
       private                = false
       topics                 = ["cloudflare", "dns", "domains", "namecheap", "opentofu"]
       protection_profile     = "strict"
