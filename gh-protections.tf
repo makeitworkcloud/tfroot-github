@@ -4,6 +4,23 @@ data "github_app" "chart_updater" {
   slug = "makeitworkbot"
 }
 
+locals {
+  makeitworkbot_auto_merge_repositories = toset([
+    ".github",
+    "cflan",
+    "charts",
+    "images",
+    "kustomize-cluster",
+    "shared-workflows",
+    "terraform-libvirt-domain",
+    "tfroot-aws",
+    "tfroot-cloudflare",
+    "tfroot-gcp",
+    "tfroot-github",
+    "www",
+  ])
+}
+
 # Strict protection requires pull requests and configured CI checks. Private
 # repositories remain excluded because their GitHub plan does not enforce this
 # organization policy through this resource.
@@ -32,11 +49,9 @@ resource "github_branch_protection" "protections" {
   }
   restrict_pushes {
     # Push allowances do not bypass the pull-request or required-check gates.
-    # The chart updater App is added only for its kustomize-cluster destination
-    # so GitHub may complete an eligible auto-merge after `test` passes.
     push_allowances = concat(
       ["${var.github_owner}/${github_team.admins.slug}"],
-      each.key == "kustomize-cluster" ? [data.github_app.chart_updater.node_id] : [],
+      contains(local.makeitworkbot_auto_merge_repositories, each.key) ? [data.github_app.chart_updater.node_id] : [],
     )
   }
   # Seed centrally managed files before protecting a newly added repository's
