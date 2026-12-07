@@ -10,7 +10,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["pre-commit", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "agent-knowledge" = {
       archived               = false
@@ -55,7 +55,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["lint-and-test (3.10)", "lint-and-test (3.11)", "lint-and-test (3.12)", "lint-and-test (3.13)", "type-check", "package", "changelog", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "pip"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "channel-project" = {
       archived               = false
@@ -73,7 +73,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["test", "factory-review / design-review"]
       dependabot_ecosystems  = []
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "hero-host-config" = {
       archived               = false
@@ -91,7 +91,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["checks", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "docker"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "kustomize-cluster" = {
       archived               = false
@@ -118,7 +118,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["test", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "tfroot-aws" = {
       archived               = false
@@ -127,7 +127,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["opentofu / test", "opentofu / plan", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "tfroot-cloudflare" = {
       archived               = false
@@ -136,7 +136,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["opentofu / test", "opentofu / plan", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "tfroot-gcp" = {
       archived               = false
@@ -145,7 +145,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["opentofu / test", "opentofu / plan", "factory-review / design-review"]
       dependabot_ecosystems  = []
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "tfroot-github" = {
       archived               = false
@@ -154,7 +154,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["opentofu / test", "opentofu / plan", "synthetic-tests", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
     "tfroot-libvirt" = {
       archived               = false
@@ -181,7 +181,7 @@ locals {
       protection_profile     = "strict"
       required_status_checks = ["static-checks", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions"]
-      allow_auto_merge       = false
+      allow_auto_merge       = true
     }
   }
 
