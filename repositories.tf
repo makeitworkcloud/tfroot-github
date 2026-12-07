@@ -8,7 +8,7 @@ locals {
       private                = false
       topics                 = ["community-health", "github", "org-profile"]
       protection_profile     = "strict"
-      required_status_checks = ["pre-commit"]
+      required_status_checks = ["pre-commit", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions"]
       allow_auto_merge       = false
     }
@@ -53,7 +53,7 @@ locals {
       private                = false
       topics                 = ["cloudflare", "dns", "networking", "networkmanager", "python"]
       protection_profile     = "strict"
-      required_status_checks = ["lint-and-test (3.10)", "lint-and-test (3.11)", "lint-and-test (3.12)", "lint-and-test (3.13)", "type-check", "package", "changelog"]
+      required_status_checks = ["lint-and-test (3.10)", "lint-and-test (3.11)", "lint-and-test (3.12)", "lint-and-test (3.13)", "type-check", "package", "changelog", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "pip"]
       allow_auto_merge       = false
     }
@@ -71,7 +71,7 @@ locals {
       private                = false
       topics                 = ["ghcr", "gitops", "helm", "helm-charts", "oci"]
       protection_profile     = "strict"
-      required_status_checks = ["test"]
+      required_status_checks = ["test", "factory-review / design-review"]
       dependabot_ecosystems  = []
       allow_auto_merge       = false
     }
@@ -89,7 +89,7 @@ locals {
       private                = false
       topics                 = ["buildah", "containerfiles", "custom-runners", "github-actions", "opentofu"]
       protection_profile     = "strict"
-      required_status_checks = ["checks"]
+      required_status_checks = ["checks", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "docker"]
       allow_auto_merge       = false
     }
@@ -98,7 +98,7 @@ locals {
       private                = false
       topics                 = ["app-of-apps", "argocd", "gitops", "k3s", "ksops", "kustomize", "sops"]
       protection_profile     = "strict"
-      required_status_checks = ["test", "ci-logging / ci-logging"]
+      required_status_checks = ["test", "ci-logging / ci-logging", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions"]
       allow_auto_merge       = true
     }
@@ -116,7 +116,7 @@ locals {
       private                = false
       topics                 = ["cloud-init", "libvirt", "libvirt-provider", "terraform-module"]
       protection_profile     = "strict"
-      required_status_checks = ["test"]
+      required_status_checks = ["test", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
       allow_auto_merge       = false
     }
@@ -125,7 +125,7 @@ locals {
       private                = false
       topics                 = ["aws-provider", "kms", "opentofu", "s3-backend", "sops", "tfstate"]
       protection_profile     = "strict"
-      required_status_checks = ["opentofu / test", "opentofu / plan"]
+      required_status_checks = ["opentofu / test", "opentofu / plan", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
       allow_auto_merge       = false
     }
@@ -134,7 +134,7 @@ locals {
       private                = false
       topics                 = ["cloudflare", "cloudflare-access", "cloudflare-tunnel", "opentofu", "s3-backend", "sops", "tfstate"]
       protection_profile     = "strict"
-      required_status_checks = ["opentofu / test", "opentofu / plan"]
+      required_status_checks = ["opentofu / test", "opentofu / plan", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
       allow_auto_merge       = false
     }
@@ -143,7 +143,7 @@ locals {
       private                = false
       topics                 = ["gcp", "gcs-backend", "kms", "opentofu", "sops", "tfstate", "workload-identity-federation"]
       protection_profile     = "strict"
-      required_status_checks = ["opentofu / test", "opentofu / plan"]
+      required_status_checks = ["opentofu / test", "opentofu / plan", "factory-review / design-review"]
       dependabot_ecosystems  = []
       allow_auto_merge       = false
     }
@@ -152,7 +152,7 @@ locals {
       private                = false
       topics                 = ["github-actions", "opentofu", "s3-backend", "sops", "tfstate", "terraform-provider-github"]
       protection_profile     = "strict"
-      required_status_checks = ["opentofu / test", "opentofu / plan", "synthetic-tests"]
+      required_status_checks = ["opentofu / test", "opentofu / plan", "synthetic-tests", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions", "opentofu"]
       allow_auto_merge       = false
     }
@@ -179,7 +179,7 @@ locals {
       private                = false
       topics                 = ["css", "html", "pwa", "s3", "static-site"]
       protection_profile     = "strict"
-      required_status_checks = ["static-checks"]
+      required_status_checks = ["static-checks", "factory-review / design-review"]
       dependabot_ecosystems  = ["github-actions"]
       allow_auto_merge       = false
     }
