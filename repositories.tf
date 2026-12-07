@@ -61,8 +61,8 @@ locals {
       archived               = false
       private                = true
       topics                 = ["cloudflare", "dns", "opentofu", "video-streaming"]
-      protection_profile     = "none"
-      required_status_checks = []
+      protection_profile     = "strict"
+      required_status_checks = ["opentofu / test", "opentofu / plan"]
       dependabot_ecosystems  = []
       allow_auto_merge       = false
     }
@@ -79,8 +79,8 @@ locals {
       archived               = false
       private                = true
       topics                 = ["ansible", "cloudflare-zero-trust", "configuration-management", "node-exporter", "rhel", "systemd"]
-      protection_profile     = "none"
-      required_status_checks = []
+      protection_profile     = "strict"
+      required_status_checks = ["syntax"]
       dependabot_ecosystems  = ["github-actions"]
       allow_auto_merge       = false
     }
