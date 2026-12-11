@@ -4,13 +4,11 @@ data "github_app" "chart_updater" {
   slug = "makeitworkbot"
 }
 
-# Strict protection requires pull requests and configured CI checks. Private
-# repositories remain excluded because their GitHub plan does not enforce this
-# organization policy through this resource.
+# Strict protection requires pull requests and configured CI checks.
 resource "github_branch_protection" "protections" {
   for_each = {
     for name, repository in local.repositories : name => repository
-    if !repository.archived && !repository.private && repository.protection_profile == "strict"
+    if !repository.archived && repository.protection_profile == "strict"
   }
 
   repository_id                   = github_repository.repositories[each.key].node_id
